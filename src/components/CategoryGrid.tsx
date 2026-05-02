@@ -133,7 +133,7 @@ export default function CategoryGrid() {
                     loading="lazy"
                   />
                   <div className="product-card__brand-cover" aria-hidden="true">
-                    <img src="/logo.png" alt="" className="product-card__brand-logo" />
+                    <img src="/logo.png" alt="" className="product-card__brand-logo" width="80" height="80" />
                   </div>
                 </div>
                 <span className="product-card__name">{product.name}</span>

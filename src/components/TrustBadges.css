@@ -1,0 +1,82 @@
+/* TrustBadges – "Por qué confiar en Satuka" */
+.trust {
+  padding: var(--spacing-20) 0;
+  background: var(--color-bg-section);
+}
+
+.trust__header {
+  text-align: center;
+  margin-bottom: var(--spacing-12);
+}
+
+.trust__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-6);
+}
+
+/* Tarjeta */
+.trust-badge {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-8) var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-4);
+  transition: var(--transition);
+  height: 100%;
+}
+
+.trust-badge:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary);
+}
+
+.trust-badge__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, rgba(233, 30, 140, 0.1) 0%, rgba(0, 188, 212, 0.1) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.trust-badge__title {
+  font-size: var(--font-size-lg);
+  font-weight: 800;
+  color: var(--color-dark);
+  margin: 0;
+  line-height: 1.3;
+}
+
+.trust-badge__desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .trust__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .trust {
+    padding: var(--spacing-16) 0;
+  }
+
+  .trust__grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}

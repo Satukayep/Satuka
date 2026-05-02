@@ -1,0 +1,139 @@
+/* FinalCTA – sección de cierre con CTA WhatsApp */
+.finalcta {
+  position: relative;
+  padding: var(--spacing-24) 0;
+  background: var(--gradient-hero);
+  overflow: hidden;
+  text-align: center;
+}
+
+.finalcta__bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(233, 30, 140, 0.25) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 50%, rgba(0, 188, 212, 0.2) 0%, transparent 55%);
+  pointer-events: none;
+}
+
+.finalcta__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-5);
+  max-width: 680px;
+}
+
+.finalcta__eyebrow {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin: 0;
+}
+
+.finalcta__title {
+  font-size: var(--font-size-5xl);
+  font-weight: 900;
+  color: var(--color-white);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.finalcta__title-accent {
+  color: var(--color-primary-light);
+}
+
+.finalcta__desc {
+  font-size: var(--font-size-lg);
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0;
+}
+
+/* Botón WhatsApp grande */
+.finalcta__btn {
+  background: #25d366;
+  color: var(--color-white);
+  font-size: var(--font-size-base);
+  padding: 1rem 2.5rem;
+  gap: var(--spacing-3);
+  box-shadow: 0 6px 30px rgba(37, 211, 102, 0.45);
+  margin-top: var(--spacing-2);
+}
+
+.finalcta__btn:hover {
+  background: #1da851;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 35px rgba(37, 211, 102, 0.55);
+}
+
+.finalcta__btn:focus-visible {
+  outline: 3px solid var(--color-white);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px #25d366;
+}
+
+.finalcta__micro {
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  margin: 0;
+  margin-top: calc(var(--spacing-2) * -1);
+}
+
+/* Payment chips */
+.finalcta__payments {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.finalcta__payments-label {
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.45);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.finalcta__pay-chip {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  padding: 0.2rem 0.7rem;
+  border-radius: var(--radius-full);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .finalcta {
+    padding: var(--spacing-20) 0;
+  }
+
+  .finalcta__title {
+    font-size: var(--font-size-4xl);
+  }
+
+  .finalcta__btn {
+    width: 100%;
+    justify-content: center;
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 480px) {
+  .finalcta__title {
+    font-size: var(--font-size-3xl);
+  }
+}

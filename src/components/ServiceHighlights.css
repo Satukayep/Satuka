@@ -13,6 +13,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--spacing-6);
+  align-items: stretch;
 }
 
 /* Tarjeta de servicio */
@@ -27,6 +28,8 @@
   transition: var(--transition);
   position: relative;
   overflow: hidden;
+  /* Igual altura en todas las tarjetas */
+  height: 100%;
 }
 
 .service-card::before {

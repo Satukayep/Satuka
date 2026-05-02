@@ -106,6 +106,8 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  /* Offset para header sticky (topbar 36px + header 70px + buffer 8px) */
+  scroll-padding-top: 114px;
 }
 
 body {
@@ -224,6 +226,23 @@ ol {
 :focus-visible {
   outline: 3px solid var(--color-primary);
   outline-offset: 2px;
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--color-white);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px var(--color-primary);
+}
+
+.btn-primary:active,
+.btn-whatsapp:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-primary);
+}
+
+/* Asegura que secciones con id no queden tapadas por el header */
+section[id] {
+  scroll-margin-top: 114px;
 }
 
 /* ---- Scrollbar personalizado ---- */
