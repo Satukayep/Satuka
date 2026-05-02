@@ -71,6 +71,24 @@
   border-left: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+/* Icon-based stat */
+.stat-item--icon .stat-item__icon {
+  color: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-1);
+}
+
+.stat-item__sublabel {
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  text-align: center;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .stats__inner {

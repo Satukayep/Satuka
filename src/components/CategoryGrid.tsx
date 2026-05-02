@@ -77,12 +77,13 @@ export default function CategoryGrid() {
   const active = CATEGORIES.find((c) => c.id === activeTab) ?? CATEGORIES[0]
 
   return (
-    <section className="catgrid" aria-label="Catálogo de productos por categoría">
+    <section id="catalogo" className="catgrid" aria-label="Catálogo de productos por categoría">
       <div className="container">
         <header className="catgrid__header">
           <h2 className="section-title">Nuestro Catálogo</h2>
           <p className="section-subtitle">
-            Explorá todas las categorías disponibles y contactanos para hacer tu pedido
+            Elige tu plataforma o servicio y escríbenos por WhatsApp para activarlo hoy.
+            Revisa las categorías, selecciona lo que necesitas y te damos el precio en segundos.
           </p>
         </header>
 
@@ -144,7 +145,7 @@ export default function CategoryGrid() {
         {/* CTA general */}
         <div className="catgrid__footer">
           <p className="catgrid__footer-text">
-            ¿No encontrás lo que buscás?
+            ¿No encuentras lo que buscas? Escríbenos — tenemos más opciones disponibles.
           </p>
           <a
             href={WA_GENERAL}
@@ -155,6 +156,9 @@ export default function CategoryGrid() {
             <IconWhatsApp aria-hidden="true" />
             Consultar por WhatsApp
           </a>
+          <p className="catgrid__footer-micro">
+            Atención 9:00 am – 11:00 pm | Pagos: Yape, Plin, BCP, Binance
+          </p>
         </div>
       </div>
     </section>

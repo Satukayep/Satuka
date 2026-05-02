@@ -67,9 +67,9 @@ export default function Header() {
           className="btn btn-primary header__cta"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Realizar Compra por WhatsApp"
+          aria-label="Consultar por WhatsApp"
         >
-          Realizar Compra
+          Consultar por WhatsApp
         </a>
 
         {/* Hamburger */}
@@ -132,7 +132,7 @@ export default function Header() {
             rel="noopener noreferrer"
             onClick={closeMenu}
           >
-            Realizar Compra
+            Consultar por WhatsApp
           </a>
         </nav>
       )}

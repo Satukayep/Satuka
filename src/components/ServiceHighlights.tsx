@@ -1,34 +1,46 @@
 import './ServiceHighlights.css'
 
-const WHATSAPP_URL = 'https://wa.me/51912098084?text=Hola%20quiero%20información'
+const WA_SOFTWARE =
+  'https://wa.me/51912098084?text=Hola%2C+necesito+informaci%C3%B3n+sobre+software+o+licencias.+%C2%BFQu%C3%A9+opciones+tienen%3F'
+const WA_SEGUIDORES =
+  'https://wa.me/51912098084?text=Hola%2C+quiero+informaci%C3%B3n+sobre+seguidores+o+servicios+para+redes+sociales.+%C2%BFQu%C3%A9+tienen%3F'
 
 const SERVICES = [
   {
-    id: 'juegos',
-    icon: <IconGamepad />,
-    title: 'Juegos en Línea',
+    id: 'streaming',
+    icon: <IconPlay />,
+    title: 'Streaming y Plataformas',
     description:
-      'Las recargas más solicitadas a nivel mundial en 1 sólo lugar. Disponibles desde la comodidad de tu hogar.',
+      'Netflix, Disney+, HBO Max, Spotify, YouTube Premium y muchas más. Elige tu plataforma favorita y la activamos hoy mismo.',
     color: 'var(--color-primary)',
     colorBg: 'rgba(233, 30, 140, 0.08)',
+    ctaText: 'Ver catálogo',
+    ctaHref: '#catalogo',
+    external: false,
   },
   {
-    id: 'multimedia',
-    icon: <IconPlay />,
-    title: 'Servicios Multimedia',
+    id: 'software',
+    icon: <IconMonitor />,
+    title: 'Software y Licencias',
     description:
-      'No te pierdas de tus series y películas favoritas, disponemos de membresías por pantallas o cuentas completas en servicios multimedia.',
+      'Office, Windows, antivirus y herramientas para tu PC o negocio. Licencias originales con activación guiada paso a paso.',
     color: 'var(--color-secondary)',
     colorBg: 'rgba(0, 188, 212, 0.08)',
+    ctaText: 'Consultar por WhatsApp',
+    ctaHref: WA_SOFTWARE,
+    external: true,
   },
   {
-    id: 'recargas',
-    icon: <IconPhone />,
-    title: 'Recargas Celulares',
+    id: 'seguidores',
+    icon: <IconUsers />,
+    title: 'Seguidores & Servicios Digitales',
     description:
-      'Mantén a los tuyos conectados con recargas celulares en Paraguay desde la comodidad de tu hogar.',
+      'Impulsa tus redes sociales con seguidores, likes y reproducciones para Instagram, TikTok, YouTube y Facebook.',
     color: '#7c3aed',
     colorBg: 'rgba(124, 58, 237, 0.08)',
+    ctaText: 'Consultar por WhatsApp',
+    ctaHref: WA_SEGUIDORES,
+    external: true,
   },
 ] as const
 
@@ -39,7 +51,7 @@ export default function ServiceHighlights() {
         <header className="services__header">
           <h2 className="section-title">Nuestros Servicios</h2>
           <p className="section-subtitle">
-            Todo el mundo digital que necesitás, en un solo lugar
+            Todo lo que necesitas en el mundo digital, en un solo lugar.
           </p>
         </header>
 
@@ -61,13 +73,19 @@ export default function ServiceHighlights() {
               <h3 className="service-card__title">{s.title}</h3>
               <p className="service-card__desc">{s.description}</p>
               <a
-                href={WHATSAPP_URL}
+                href={s.ctaHref}
                 className="service-card__link"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Contactar para ${s.title}`}
+                {...(s.external
+                  ? { target: '_blank', rel: 'noopener noreferrer' }
+                  : {
+                      onClick: (e: React.MouseEvent) => {
+                        e.preventDefault()
+                        document.getElementById('catalogo')?.scrollIntoView({ behavior: 'smooth' })
+                      },
+                    })}
+                aria-label={`${s.ctaText} – ${s.title}`}
               >
-                Saber más
+                {s.ctaText}
                 <IconArrow aria-hidden="true" />
               </a>
             </article>
@@ -75,18 +93,6 @@ export default function ServiceHighlights() {
         </div>
       </div>
     </section>
-  )
-}
-
-function IconGamepad() {
-  return (
-    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <line x1="6" y1="12" x2="10" y2="12" />
-      <line x1="8" y1="10" x2="8" y2="14" />
-      <line x1="15" y1="13" x2="15.01" y2="13" />
-      <line x1="18" y1="11" x2="18.01" y2="11" />
-      <rect x="2" y="6" width="20" height="12" rx="2" />
-    </svg>
   )
 }
 
@@ -99,11 +105,23 @@ function IconPlay() {
   )
 }
 
-function IconPhone() {
+function IconMonitor() {
   return (
     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
-      <line x1="12" y1="18" x2="12.01" y2="18" />
+      <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+      <line x1="8" y1="21" x2="16" y2="21" />
+      <line x1="12" y1="17" x2="12" y2="21" />
+    </svg>
+  )
+}
+
+function IconUsers() {
+  return (
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
     </svg>
   )
 }

@@ -27,29 +27,29 @@ export default function FeaturedServices() {
         {/* Contenido derecho */}
         <div className="featured__content">
           <span className="featured__eyebrow">Lo que ofrecemos</span>
-          <h2 className="featured__title">Productos y Servicios</h2>
+          <h2 className="featured__title">Productos y Servicios Digitales</h2>
           <p className="featured__desc">
-            Disponemos de Códigos Digitales y Recargas, Licencias de Software, Antivirus y
-            la mayoría del contenido digital disponible hoy en día en la red, desde
-            Videojuegos hasta los mas completos programas y softwares para profesionales.
+            Somos tu tienda digital de confianza en Perú. Ofrecemos plataformas de
+            streaming, licencias de software y servicios para redes sociales — todo
+            activado de forma rápida y con soporte real de persona a persona.
           </p>
 
           <ul className="featured__list">
             <li className="featured__list-item">
               <IconCheck />
-              Códigos Digitales y Recargas
+              Plataformas de streaming (mensual o anual según disponibilidad)
             </li>
             <li className="featured__list-item">
               <IconCheck />
-              Licencias de Software y Antivirus
+              Licencias de software y antivirus
             </li>
             <li className="featured__list-item">
               <IconCheck />
-              Cuentas de Servicios Multimedia
+              Servicios para redes sociales (seguidores, likes y más)
             </li>
             <li className="featured__list-item">
               <IconCheck />
-              Juegos y Recargas de Gaming
+              Atención personalizada vía WhatsApp, sin bots
             </li>
           </ul>
 
@@ -58,11 +58,14 @@ export default function FeaturedServices() {
             className="btn btn-primary featured__cta"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Contactar ahora por WhatsApp"
+            aria-label="Escríbenos por WhatsApp"
           >
             <IconWhatsApp aria-hidden="true" />
-            Contactar Ahora
+            Escríbenos por WhatsApp
           </a>
+          <p className="featured__cta-micro">
+            Cuéntanos qué buscas y te asesoramos al instante.
+          </p>
         </div>
       </div>
     </section>

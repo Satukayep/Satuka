@@ -118,6 +118,13 @@
   margin-top: var(--spacing-2);
 }
 
+.featured__cta-micro {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-top: calc(var(--spacing-2) * -1);
+  font-weight: 600;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .featured__inner {

@@ -168,6 +168,17 @@
   font-size: var(--font-size-base);
   color: var(--color-text-muted);
   font-weight: 600;
+  text-align: center;
+  width: 100%;
+}
+
+.catgrid__footer-micro {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+  font-weight: 600;
+  text-align: center;
+  width: 100%;
+  margin-top: calc(var(--spacing-2) * -1);
 }
 
 /* Responsive */

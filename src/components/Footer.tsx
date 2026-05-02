@@ -128,7 +128,7 @@ export default function Footer() {
       {/* Barra inferior */}
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
-          <p className="footer__copy">Satuka © 2017–{year}. Derechos Reservados.</p>
+          <p className="footer__copy">Satuka © 2021–{year}. Derechos Reservados.</p>
           <p className="footer__credits">Mundo Digital a tu Alcance.</p>
         </div>
       </div>

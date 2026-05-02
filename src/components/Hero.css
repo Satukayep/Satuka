@@ -106,6 +106,46 @@
   transform: translateY(-2px);
 }
 
+.hero__title-accent {
+  color: var(--color-primary-light);
+}
+
+.hero__cta-micro {
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.55);
+  margin-top: calc(var(--spacing-2) * -1);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* Payment badges */
+.hero__payments {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  flex-wrap: wrap;
+}
+
+.hero__payments-label {
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-right: var(--spacing-1);
+}
+
+.hero__payment-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-full);
+}
+
 /* Trust badges */
 .hero__trust {
   display: flex;
@@ -224,6 +264,10 @@
   }
 
   .hero__trust {
+    justify-content: center;
+  }
+
+  .hero__payments {
     justify-content: center;
   }
 

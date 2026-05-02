@@ -5,6 +5,7 @@ import ServiceHighlights from './components/ServiceHighlights'
 import Stats from './components/Stats'
 import FeaturedServices from './components/FeaturedServices'
 import CategoryGrid from './components/CategoryGrid'
+import FAQ from './components/FAQ'
 import Footer from './components/Footer'
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         <Stats />
         <FeaturedServices />
         <CategoryGrid />
+        <FAQ />
       </main>
       <Footer />
     </>
